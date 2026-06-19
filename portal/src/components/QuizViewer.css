@@ -1,0 +1,118 @@
+.quiz-viewer-container {
+  padding: 2rem;
+  width: 100%;
+  height: 100%;
+  overflow-y: auto;
+}
+
+.quiz-header {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding-bottom: 1rem;
+}
+
+.quiz-icon {
+  font-size: 1.5rem;
+}
+
+.quiz-header h3 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+.quiz-progress {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-bottom: 1rem;
+}
+
+.quiz-progress span {
+  font-weight: 600;
+  color: var(--primary-accent);
+}
+
+.quiz-question-text {
+  font-size: 1.25rem;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.quiz-options {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.quiz-option {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+  color: var(--text-main);
+  font-size: 1rem;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.quiz-option:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateX(5px);
+}
+
+.quiz-option.correct {
+  background: rgba(76, 175, 80, 0.2);
+  border-color: #4caf50;
+  color: #81c784;
+}
+
+.quiz-option.incorrect {
+  background: rgba(244, 67, 54, 0.2);
+  border-color: #f44336;
+  color: #e57373;
+}
+
+.quiz-explanation {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background: rgba(0, 0, 0, 0.2);
+  border-left: 4px solid var(--primary-accent);
+  border-radius: 0 8px 8px 0;
+}
+
+.quiz-explanation p {
+  margin: 0 0 1rem 0;
+  line-height: 1.5;
+}
+
+.quiz-btn {
+  background: var(--primary-accent);
+  color: #fff;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.quiz-btn:hover {
+  background: #1565c0;
+}
+
+.quiz-score-section {
+  text-align: center;
+  padding: 3rem 0;
+}
+
+.quiz-score-section h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: var(--primary-accent);
+}
